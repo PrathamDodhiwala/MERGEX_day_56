@@ -1,0 +1,161 @@
+category,item,value,unit,synthetic_flag
+Valuation,CMP001 WACC,0.1258527249,decimal,SYNTHETIC
+Valuation,CMP001 enterprise value (selected),648252.3294,INR m,SYNTHETIC
+Valuation,CMP001 implied share price,1120.72283,INR,SYNTHETIC
+Valuation,CMP002 WACC,0.120028076,decimal,SYNTHETIC
+Valuation,CMP002 enterprise value (selected),518908.1912,INR m,SYNTHETIC
+Valuation,CMP002 implied share price,1030.02016,INR,SYNTHETIC
+Valuation,CMP003 WACC,0.1261615283,decimal,SYNTHETIC
+Valuation,CMP003 enterprise value (selected),1180180.322,INR m,SYNTHETIC
+Valuation,CMP003 implied share price,1068.378294,INR,SYNTHETIC
+Valuation,CMP004 WACC,0.11257323,decimal,SYNTHETIC
+Valuation,CMP004 enterprise value (selected),639463.1302,INR m,SYNTHETIC
+Valuation,CMP004 implied share price,518.1290945,INR,SYNTHETIC
+Valuation,CMP005 WACC,0.1254078814,decimal,SYNTHETIC
+Valuation,CMP005 enterprise value (selected),508829.8403,INR m,SYNTHETIC
+Valuation,CMP005 implied share price,562.3496573,INR,SYNTHETIC
+Valuation,CMP006 WACC,0.1101704288,decimal,SYNTHETIC
+Valuation,CMP006 enterprise value (selected),1513709.547,INR m,SYNTHETIC
+Valuation,CMP006 implied share price,1595.189638,INR,SYNTHETIC
+Valuation,CMP007 WACC,0.101585173,decimal,SYNTHETIC
+Valuation,CMP007 enterprise value (selected),1217102.696,INR m,SYNTHETIC
+Valuation,CMP007 implied share price,3623.132348,INR,SYNTHETIC
+Valuation,CMP008 WACC,0.1147241837,decimal,SYNTHETIC
+Valuation,CMP008 enterprise value (selected),660040.4991,INR m,SYNTHETIC
+Valuation,CMP008 implied share price,665.8696523,INR,SYNTHETIC
+Valuation,CMP009 WACC,0.1107144999,decimal,SYNTHETIC
+Valuation,CMP009 enterprise value (selected),1001585.233,INR m,SYNTHETIC
+Valuation,CMP009 implied share price,816.3155365,INR,SYNTHETIC
+Valuation,CMP010 WACC,0.1039011828,decimal,SYNTHETIC
+Valuation,CMP010 enterprise value (selected),736214.3685,INR m,SYNTHETIC
+Valuation,CMP010 implied share price,1420.554794,INR,SYNTHETIC
+Valuation,CMP011 WACC,0.117364321,decimal,SYNTHETIC
+Valuation,CMP011 enterprise value (selected),318082.0065,INR m,SYNTHETIC
+Valuation,CMP011 implied share price,317.9248593,INR,SYNTHETIC
+Valuation,CMP012 WACC,0.09553938115,decimal,SYNTHETIC
+Valuation,CMP012 enterprise value (selected),413653.087,INR m,SYNTHETIC
+Valuation,CMP012 implied share price,723.0495991,INR,SYNTHETIC
+Valuation,CMP013 WACC,0.1073992186,decimal,SYNTHETIC
+Valuation,CMP013 enterprise value (selected),316910.3449,INR m,SYNTHETIC
+Valuation,CMP013 implied share price,943.8699708,INR,SYNTHETIC
+Valuation,CMP014 WACC,0.1040818021,decimal,SYNTHETIC
+Valuation,CMP014 enterprise value (selected),387111.5908,INR m,SYNTHETIC
+Valuation,CMP014 implied share price,1533.185082,INR,SYNTHETIC
+Valuation,CMP015 WACC,0.10607206,decimal,SYNTHETIC
+Valuation,CMP015 enterprise value (selected),373152.0894,INR m,SYNTHETIC
+Valuation,CMP015 implied share price,334.0577527,INR,SYNTHETIC
+Valuation,CMP016 WACC,0.1032824371,decimal,SYNTHETIC
+Valuation,CMP016 enterprise value (selected),366870.6349,INR m,SYNTHETIC
+Valuation,CMP016 implied share price,518.2182304,INR,SYNTHETIC
+Valuation,CMP017 WACC,0.1144159587,decimal,SYNTHETIC
+Valuation,CMP017 enterprise value (selected),213217.5883,INR m,SYNTHETIC
+Valuation,CMP017 implied share price,522.8994541,INR,SYNTHETIC
+Valuation,CMP018 WACC,0.108018082,decimal,SYNTHETIC
+Valuation,CMP018 enterprise value (selected),95868.03871,INR m,SYNTHETIC
+Valuation,CMP018 implied share price,99.16928273,INR,SYNTHETIC
+Valuation,CMP019 WACC,0.1122761152,decimal,SYNTHETIC
+Valuation,CMP019 enterprise value (selected),284944.357,INR m,SYNTHETIC
+Valuation,CMP019 implied share price,384.3503428,INR,SYNTHETIC
+Valuation,CMP020 WACC,0.1095682001,decimal,SYNTHETIC
+Valuation,CMP020 enterprise value (selected),244606.6663,INR m,SYNTHETIC
+Valuation,CMP020 implied share price,192.3148097,INR,SYNTHETIC
+Valuation,CMP021 WACC,0.1034753074,decimal,SYNTHETIC
+Valuation,CMP021 enterprise value (selected),522684.6878,INR m,SYNTHETIC
+Valuation,CMP021 implied share price,538.6205429,INR,SYNTHETIC
+Valuation,CMP022 WACC,0.1109635689,decimal,SYNTHETIC
+Valuation,CMP022 enterprise value (selected),287763.2685,INR m,SYNTHETIC
+Valuation,CMP022 implied share price,394.1022376,INR,SYNTHETIC
+Valuation,CMP023 WACC,0.1133855578,decimal,SYNTHETIC
+Valuation,CMP023 enterprise value (selected),157268.7434,INR m,SYNTHETIC
+Valuation,CMP023 implied share price,571.8747712,INR,SYNTHETIC
+Valuation,CMP024 WACC,0.1157267784,decimal,SYNTHETIC
+Valuation,CMP024 enterprise value (selected),211930.0465,INR m,SYNTHETIC
+Valuation,CMP024 implied share price,265.5381402,INR,SYNTHETIC
+Valuation,CMP025 WACC,0.09775439126,decimal,SYNTHETIC
+Valuation,CMP025 enterprise value (selected),996093.3481,INR m,SYNTHETIC
+Valuation,CMP025 implied share price,3332.389204,INR,SYNTHETIC
+Valuation,CMP026 WACC,0.09374469629,decimal,SYNTHETIC
+Valuation,CMP026 enterprise value (selected),346419.2649,INR m,SYNTHETIC
+Valuation,CMP026 implied share price,333.955831,INR,SYNTHETIC
+Valuation,CMP027 WACC,0.101840009,decimal,SYNTHETIC
+Valuation,CMP027 enterprise value (selected),504457.449,INR m,SYNTHETIC
+Valuation,CMP027 implied share price,240.7761956,INR,SYNTHETIC
+Valuation,CMP028 WACC,0.0972037884,decimal,SYNTHETIC
+Valuation,CMP028 enterprise value (selected),971036.7884,INR m,SYNTHETIC
+Valuation,CMP028 implied share price,2935.80379,INR,SYNTHETIC
+Valuation,CMP029 WACC,0.09917965745,decimal,SYNTHETIC
+Valuation,CMP029 enterprise value (selected),265423.1818,INR m,SYNTHETIC
+Valuation,CMP029 implied share price,382.5902278,INR,SYNTHETIC
+Valuation,CMP030 WACC,0.1012468682,decimal,SYNTHETIC
+Valuation,CMP030 enterprise value (selected),255519.3392,INR m,SYNTHETIC
+Valuation,CMP030 implied share price,176.004994,INR,SYNTHETIC
+Valuation,CMP031 WACC,0.1055434584,decimal,SYNTHETIC
+Valuation,CMP031 enterprise value (selected),360177.1229,INR m,SYNTHETIC
+Valuation,CMP031 implied share price,413.6570969,INR,SYNTHETIC
+Valuation,CMP032 WACC,0.09527658403,decimal,SYNTHETIC
+Valuation,CMP032 enterprise value (selected),302775.9356,INR m,SYNTHETIC
+Valuation,CMP032 implied share price,179.854753,INR,SYNTHETIC
+Valuation,CMP033 WACC,0.1009796134,decimal,SYNTHETIC
+Valuation,CMP033 enterprise value (selected),521772.4223,INR m,SYNTHETIC
+Valuation,CMP033 implied share price,656.7499962,INR,SYNTHETIC
+Valuation,CMP034 WACC,0.1046707943,decimal,SYNTHETIC
+Valuation,CMP034 enterprise value (selected),403593.0679,INR m,SYNTHETIC
+Valuation,CMP034 implied share price,1098.863616,INR,SYNTHETIC
+Valuation,CMP035 WACC,0.1004102256,decimal,SYNTHETIC
+Valuation,CMP035 enterprise value (selected),358334.6466,INR m,SYNTHETIC
+Valuation,CMP035 implied share price,294.0911913,INR,SYNTHETIC
+Valuation,CMP036 WACC,0.1033358845,decimal,SYNTHETIC
+Valuation,CMP036 enterprise value (selected),533825.5585,INR m,SYNTHETIC
+Valuation,CMP036 implied share price,323.4401858,INR,SYNTHETIC
+Merger,All-cash equity purchase price,634597.8398,INR m,SYNTHETIC
+Merger,All-cash goodwill,496812.3665,INR m,SYNTHETIC
+Merger,All-cash EPS accretion 2028,0.0007130551952,decimal,SYNTHETIC
+Merger,All-stock equity purchase price,634597.8398,INR m,SYNTHETIC
+Merger,All-stock goodwill,496812.3665,INR m,SYNTHETIC
+Merger,All-stock EPS accretion 2028,-0.05550132998,decimal,SYNTHETIC
+Merger,Mixed 50/50 equity purchase price,634597.8398,INR m,SYNTHETIC
+Merger,Mixed 50/50 goodwill,496812.3665,INR m,SYNTHETIC
+Merger,Mixed 50/50 EPS accretion 2028,-0.02603345478,decimal,SYNTHETIC
+Merger,Debt-financed equity purchase price,634597.8398,INR m,SYNTHETIC
+Merger,Debt-financed goodwill,496812.3665,INR m,SYNTHETIC
+Merger,Debt-financed EPS accretion 2028,-0.02953149527,decimal,SYNTHETIC
+Synergy,Synergy present value,27429.06568,INR m,SYNTHETIC
+Synergy,Net synergy value,24616.0473,INR m,SYNTHETIC
+LBO,Sponsor IRR 5y,0.1827240233,decimal,SYNTHETIC
+LBO,MOIC 5y,2.315350646,x,SYNTHETIC
+LBO,Sponsor IRR 6y,0.1776175494,decimal,SYNTHETIC
+LBO,MOIC 6y,2.668210856,x,SYNTHETIC
+LBO,Sponsor IRR 7y,0.173146848,decimal,SYNTHETIC
+LBO,MOIC 7y,3.060882508,x,SYNTHETIC
+PE fund,LP commitments,52000,INR m,SYNTHETIC
+PE fund,GP commitment (2%),1040,INR m,SYNTHETIC
+PE fund,Capital called (investments+fees+expenses),64420.36504,INR m,SYNTHETIC
+PE fund,Total invested,56073.07659,INR m,SYNTHETIC
+PE fund,Management fees (cumulative),7723.288447,INR m,SYNTHETIC
+PE fund,Fund expenses (cumulative),624,INR m,SYNTHETIC
+PE fund,Realised proceeds (gross),81286.87731,INR m,SYNTHETIC
+PE fund,Unrealised NAV (gross),23896.20804,INR m,SYNTHETIC
+PE fund,Gross MOIC,1.875821548,x,SYNTHETIC
+PE fund,Net MOIC (TVPI),1.506209119,x,SYNTHETIC
+PE fund,DPI,1.164018297,x,SYNTHETIC
+PE fund,RVPI,0.3421908223,x,SYNTHETIC
+PE fund,TVPI,1.506209119,x,SYNTHETIC
+PE fund,Gross IRR (XIRR),0.1670957244,decimal,SYNTHETIC
+PE fund,"Net IRR (XIRR, European)",0.1107261642,decimal,SYNTHETIC
+PE fund,Preferred return hurdle,0.08,decimal,SYNTHETIC
+PE fund,Carried interest rate,0.2,decimal,SYNTHETIC
+PE fund,GP catch-up (European),6665.278855,INR m,SYNTHETIC
+PE fund,Carried interest (European),1487.265207,INR m,SYNTHETIC
+PE fund,American carry paid to date,6877.938061,INR m,SYNTHETIC
+PE fund,Indicative clawback,577.5443552,INR m,SYNTHETIC
+Monte Carlo,enterprise_value_inr_m mean,641463.5669,see summary,SYNTHETIC
+Monte Carlo,equity_value_inr_m mean,649191.8421,see summary,SYNTHETIC
+Monte Carlo,acquisition_npv_inr_m mean,23120.51899,see summary,SYNTHETIC
+Monte Carlo,eps_accretion_pct mean,-0.02626485593,see summary,SYNTHETIC
+Monte Carlo,sponsor_irr mean,0.1877225132,see summary,SYNTHETIC
+Monte Carlo,sponsor_moic mean,2.796931184,see summary,SYNTHETIC
+Monte Carlo,leverage_year3_x mean,2.860042512,see summary,SYNTHETIC
+Monte Carlo,covenant_breach_probability mean,0.2144333333,see summary,SYNTHETIC
+Monte Carlo,capital_loss_probability mean,0.05666666667,see summary,SYNTHETIC
+Monte Carlo,acquisition_npv_positive_probability mean,0.5810666667,see summary,SYNTHETIC
+Monte Carlo,eps_accretive_probability mean,0.2385,see summary,SYNTHETIC

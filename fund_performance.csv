@@ -1,0 +1,22 @@
+metric,value,unit
+LP commitments,52000,INR m
+GP commitment (2%),1040,INR m
+Capital called (investments+fees+expenses),64420.36504,INR m
+Total invested,56073.07659,INR m
+Management fees (cumulative),7723.288447,INR m
+Fund expenses (cumulative),624,INR m
+Realised proceeds (gross),81286.87731,INR m
+Unrealised NAV (gross),23896.20804,INR m
+Gross MOIC,1.875821548,x
+Net MOIC (TVPI),1.506209119,x
+DPI,1.164018297,x
+RVPI,0.3421908223,x
+TVPI,1.506209119,x
+Gross IRR (XIRR),0.1670957244,decimal
+"Net IRR (XIRR, European)",0.1107261642,decimal
+Preferred return hurdle,0.08,decimal
+Carried interest rate,0.2,decimal
+GP catch-up (European),6665.278855,INR m
+Carried interest (European),1487.265207,INR m
+American carry paid to date,6877.938061,INR m
+Indicative clawback,577.5443552,INR m

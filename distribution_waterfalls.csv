@@ -1,0 +1,11 @@
+waterfall_structure,item,amount_inr_m
+European whole-fund (realised + NAV),return_of_capital,64420.36504
+European whole-fund (realised + NAV),preferred_return,26661.11542
+European whole-fund (realised + NAV),gp_catchup,6665.278855
+European whole-fund (realised + NAV),carried_interest,1487.265207
+European whole-fund (realised + NAV),lp_residual,5949.060829
+European whole-fund (realised + NAV),total_to_lp,97030.54128
+European whole-fund (realised + NAV),total_to_gp,8152.544062
+European whole-fund (realised + NAV),distributable,105183.0853
+American deal-by-deal (exited deals),gp_carry_paid_to_date,6877.938061
+American deal-by-deal (exited deals),indicative_clawback_vs_european_entitlement,577.5443552

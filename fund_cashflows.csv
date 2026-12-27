@@ -1,0 +1,69 @@
+date,event,investment_id,amount_inr_m,perspective
+2019-06-30,Capital call - investment,PE01,-2449.951845,LP
+2019-06-30,Capital call - investment,PE15,-1160.975838,LP
+2019-06-30,Capital call - investment,PE08,-3451.42996,LP
+2019-12-31,Capital call - management fee,FUND,-1040,LP
+2019-12-31,Capital call - fund expenses,FUND,-78,LP
+2020-06-30,Capital call - investment,PE16,-1146.901564,LP
+2020-06-30,Capital call - investment,PE02,-2426.518385,LP
+2020-06-30,Capital call - investment,PE09,-3271.629153,LP
+2020-12-31,Capital call - management fee,FUND,-1040,LP
+2020-12-31,Capital call - fund expenses,FUND,-78,LP
+2021-06-29,Capital call - follow-on,PE15,-182.2438055,LP
+2021-06-29,Capital call - follow-on,PE08,-140.5705253,LP
+2021-06-29,Capital call - follow-on,PE01,-473.5099689,LP
+2021-06-30,Capital call - investment,PE10,-3636.699482,LP
+2021-06-30,Capital call - investment,PE03,-3451.867551,LP
+2021-06-30,Capital call - investment,PE17,-3700.855177,LP
+2021-12-31,Capital call - fund expenses,FUND,-78,LP
+2021-12-31,Capital call - management fee,FUND,-1040,LP
+2022-06-30,Capital call - investment,PE04,-2304.245229,LP
+2022-06-30,Capital call - follow-on,PE09,-682.6312248,LP
+2022-06-30,Capital call - investment,PE18,-900.2285277,LP
+2022-06-30,Capital call - investment,PE11,-2280.831028,LP
+2022-06-30,Capital call - follow-on,PE02,-198.9180793,LP
+2022-06-30,Capital call - follow-on,PE16,-246.4829805,LP
+2022-12-31,Capital call - management fee,FUND,-1040,LP
+2022-12-31,Capital call - fund expenses,FUND,-78,LP
+2023-06-30,Capital call - investment,PE12,-3415.765526,LP
+2023-06-30,Capital call - follow-on,PE17,-922.9039989,LP
+2023-06-30,Capital call - investment,PE05,-2804.289826,LP
+2023-06-30,Capital call - follow-on,PE10,-85.13190894,LP
+2023-06-30,Capital call - follow-on,PE03,-616.5962302,LP
+2023-12-31,Capital call - fund expenses,FUND,-78,LP
+2023-12-31,Capital call - management fee,FUND,-1040,LP
+2024-06-29,Capital call - follow-on,PE11,-70.70266178,LP
+2024-06-29,Capital call - follow-on,PE18,-284.6250343,LP
+2024-06-29,Capital call - follow-on,PE04,-233.7974841,LP
+2024-06-30,Capital call - investment,PE13,-2462.705092,LP
+2024-06-30,Capital call - investment,PE06,-4093.06224,LP
+2024-09-30,Distribution (net of European carry reserve),PE08,7300.498452,LP
+2024-09-30,Distribution (net of European carry reserve),PE01,4939.521395,LP
+2024-09-30,Distribution (net of European carry reserve),PE15,3023.091389,LP
+2024-12-31,Capital call - management fee,FUND,-841.0961489,LP
+2024-12-31,Capital call - fund expenses,FUND,-78,LP
+2025-06-29,Capital call - follow-on,PE12,-985.2234889,LP
+2025-06-29,Capital call - follow-on,PE05,-244.9873472,LP
+2025-06-30,Capital call - investment,PE14,-2661.188916,LP
+2025-06-30,Capital call - investment,PE07,-2603.703146,LP
+2025-09-30,Distribution (net of European carry reserve),PE09,4027.104308,LP
+2025-09-30,Distribution (net of European carry reserve),PE02,3454.816561,LP
+2025-09-30,Distribution (net of European carry reserve),PE16,1836.253591,LP
+2025-12-31,Capital call - fund expenses,FUND,-78,LP
+2025-12-31,Capital call - management fee,FUND,-841.0961489,LP
+2026-06-30,Capital call - follow-on,PE13,-530.6837973,LP
+2026-06-30,Capital call - follow-on,PE06,-1068.395134,LP
+2026-09-30,Distribution (net of European carry reserve),PE12,2977.306184,LP
+2026-09-30,Distribution (net of European carry reserve),PE18,2769.778348,LP
+2026-09-30,Distribution (net of European carry reserve),PE11,4547.257861,LP
+2026-09-30,Distribution (net of European carry reserve),PE03,7892.539546,LP
+2026-09-30,Distribution (net of European carry reserve),PE13,1839.795966,LP
+2026-09-30,Distribution (net of European carry reserve),PE06,3387.811296,LP
+2026-09-30,Distribution (net of European carry reserve),PE05,1434.139197,LP
+2026-09-30,Distribution (net of European carry reserve),PE04,5240.254071,LP
+2026-09-30,Distribution (net of European carry reserve),PE17,12162.86082,LP
+2026-09-30,Distribution (net of European carry reserve),PE10,8153.454617,LP
+2026-12-31,Capital call - fund expenses,FUND,-78,LP
+2026-12-31,Capital call - management fee,FUND,-841.0961489,LP
+2027-06-30,Capital call - follow-on,PE14,-62.921238,LP
+2027-06-30,Capital call - follow-on,PE07,-819.9031973,LP

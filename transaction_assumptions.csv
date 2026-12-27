@@ -1,0 +1,5 @@
+structure,acquirer_id,acquirer_name,target_id,target_name,unaffected_target_share_price_inr,acquisition_premium,offer_price_per_share_inr,equity_purchase_price_inr_m,enterprise_value_paid_inr_m,ev_ebitda_paid,cash_consideration_pct,stock_consideration_pct,new_debt_rate,transaction_fee_rate,synthetic_flag
+All-cash,CMP003,DataForge Ltd (Synthetic),CMP004,PixelGrid Ltd (Synthetic),428.9248638,0.22,523.2883339,634597.8398,626869.5647,14.88594482,1,0,0.092,0.018,SYNTHETIC
+All-stock,CMP003,DataForge Ltd (Synthetic),CMP004,PixelGrid Ltd (Synthetic),428.9248638,0.22,523.2883339,634597.8398,626869.5647,14.88594482,0,1,0.092,0.018,SYNTHETIC
+Mixed 50/50,CMP003,DataForge Ltd (Synthetic),CMP004,PixelGrid Ltd (Synthetic),428.9248638,0.22,523.2883339,634597.8398,626869.5647,14.88594482,0.5,0.5,0.092,0.018,SYNTHETIC
+Debt-financed,CMP003,DataForge Ltd (Synthetic),CMP004,PixelGrid Ltd (Synthetic),428.9248638,0.22,523.2883339,634597.8398,626869.5647,14.88594482,1,0,0.092,0.018,SYNTHETIC

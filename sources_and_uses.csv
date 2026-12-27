@@ -1,0 +1,29 @@
+structure,side,item,amount_inr_m,pct_of_uses
+All-cash,Use,Equity purchase price,634597.8398,0.9365779168
+All-cash,Use,Refinance target debt,26288.56911,0.03879826207
+All-cash,Use,Transaction fees,11283.65216,0.01665309709
+All-cash,Use,Financing fees,5400.729806,0.007970724061
+All-cash,Source,Cash on hand,222109.2439,0.3278022709
+All-cash,Source,New debt,455461.547,0.6721977291
+All-cash,Source,Stock issued to sellers,0,0
+All-stock,Use,Equity purchase price,634597.8398,0.9434702574
+All-stock,Use,Refinance target debt,26288.56911,0.03908378112
+All-stock,Use,Transaction fees,11283.65216,0.01677564836
+All-stock,Use,Financing fees,450.8666553,0.0006703131537
+All-stock,Source,Cash on hand,8.731149137e-11,1.298078721e-16
+All-stock,Source,New debt,38023.08793,0.05652974263
+All-stock,Source,Stock issued to sellers,634597.8398,0.9434702574
+Mixed 50/50,Use,Equity purchase price,634597.8398,0.940807386
+Mixed 50/50,Use,Refinance target debt,26288.56911,0.03897347019
+Mixed 50/50,Use,Transaction fees,11283.65216,0.0167283004
+Mixed 50/50,Use,Financing fees,2354.660175,0.003490843405
+Mixed 50/50,Source,Cash on hand,158649.46,0.2352018465
+Mixed 50/50,Source,New debt,198576.3414,0.2943944605
+Mixed 50/50,Source,Stock issued to sellers,317298.9199,0.470403693
+Debt-financed,Use,Equity purchase price,634597.8398,0.934163147
+Debt-financed,Use,Refinance target debt,26288.56911,0.03869822889
+Debt-financed,Use,Transaction fees,11283.65216,0.01661016057
+Debt-financed,Use,Financing fees,7152.219844,0.01052846351
+Debt-financed,Source,Cash on hand,76151.74078,0.1120995776
+Debt-financed,Source,New debt,603170.5402,0.8879004224
+Debt-financed,Source,Stock issued to sellers,0,0

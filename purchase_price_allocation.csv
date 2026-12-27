@@ -1,0 +1,29 @@
+structure,item,amount_inr_m,pct_of_consideration
+All-cash,Target book equity,61639.83629,0.09713212435
+All-cash,PP&E fair-value uplift,6568.491955,0.01035063712
+All-cash,"Identifiable intangibles (customer relationships, technology, brand)",95189.67597,0.15
+All-cash,Deferred tax liability on uplifts,-25612.53087,-0.04036025536
+All-cash,Fair value of identifiable net assets,137785.4734,0.2171225061
+All-cash,Consideration transferred,634597.8398,1
+All-cash,Goodwill,496812.3665,0.7828774939
+All-stock,Target book equity,61639.83629,0.09713212435
+All-stock,PP&E fair-value uplift,6568.491955,0.01035063712
+All-stock,"Identifiable intangibles (customer relationships, technology, brand)",95189.67597,0.15
+All-stock,Deferred tax liability on uplifts,-25612.53087,-0.04036025536
+All-stock,Fair value of identifiable net assets,137785.4734,0.2171225061
+All-stock,Consideration transferred,634597.8398,1
+All-stock,Goodwill,496812.3665,0.7828774939
+Mixed 50/50,Target book equity,61639.83629,0.09713212435
+Mixed 50/50,PP&E fair-value uplift,6568.491955,0.01035063712
+Mixed 50/50,"Identifiable intangibles (customer relationships, technology, brand)",95189.67597,0.15
+Mixed 50/50,Deferred tax liability on uplifts,-25612.53087,-0.04036025536
+Mixed 50/50,Fair value of identifiable net assets,137785.4734,0.2171225061
+Mixed 50/50,Consideration transferred,634597.8398,1
+Mixed 50/50,Goodwill,496812.3665,0.7828774939
+Debt-financed,Target book equity,61639.83629,0.09713212435
+Debt-financed,PP&E fair-value uplift,6568.491955,0.01035063712
+Debt-financed,"Identifiable intangibles (customer relationships, technology, brand)",95189.67597,0.15
+Debt-financed,Deferred tax liability on uplifts,-25612.53087,-0.04036025536
+Debt-financed,Fair value of identifiable net assets,137785.4734,0.2171225061
+Debt-financed,Consideration transferred,634597.8398,1
+Debt-financed,Goodwill,496812.3665,0.7828774939
