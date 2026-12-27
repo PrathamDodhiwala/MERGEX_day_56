@@ -1,4 +1,9 @@
 # Day 56/60 — MERGEX
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
 Mergers, Acquisitions, Leveraged Buyouts & Private Equity Intelligence.
 Synthetic data throughout; INR million unless stated.
 
